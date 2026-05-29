@@ -1,0 +1,57 @@
+.Diseño{
+    background-color:rgb(26, 51, 163); 
+ 
+    display: flex;
+    flex-wrap: wrap-reverse;
+
+}
+.Escuela{
+    background-color:rgb(26, 51, 163); 
+    padding: 50px;
+   
+    display: flex;
+    flex-wrap: wrap-reverse;
+} 
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.Navegador{
+    list-style-type: none;
+    display: flex;
+    flex: auto;
+}
+ul{
+    list-style: none;
+}
+nav li a{
+     text-decoration: none;
+     background-position: center;
+     border: 3px  solid rgb(5, 133, 112);
+    background-color:#084680;
+    color: #f1f5f9;
+    padding: 20px;
+    display:block;
+    width: 200px;
+    text-align: center;
+    border-radius: 10px;
+    
+}
+nav{
+    
+height: 150px;
+    width: 1400px;
+    margin: auto;
+}
+nav ul li{
+    float: left;
+
+}
+nav li a:hover{
+   
+background-color: rgb(26, 199, 118);
+}
+body{
+    background-color: rgb(28, 114, 184);
+}
